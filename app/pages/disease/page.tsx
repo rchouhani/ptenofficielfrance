@@ -15,7 +15,7 @@ export default function DiseasePage() {
       <p className="mb-3 text-sm font-medium text-accent-text">Comprendre le gène PTEN</p>
       <h1 className="mb-6 font-display text-4xl font-bold text-ink">La maladie</h1>
       <p className="mb-4 leading-relaxed text-ink/80">
-        Cette rubrique explique, en {chapters.length} pages, ce qu&apos;est une mutation PTEN, comment elle se
+        Cette rubrique explique, ce qu&apos;est une mutation PTEN, comment elle se
         transmet, comment elle est diagnostiquée et suivie. Les pages se lisent dans l&apos;ordre ou de façon
         indépendante, selon vos besoins.
       </p>

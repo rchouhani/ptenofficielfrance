@@ -26,13 +26,13 @@ const SERVICES = [
     texte: "Comme notre partenariat avec la Color Run de Montmorency pour Octobre Rose.",
     bandes: [6, 15, 8, 13, 10],
   },
-  {
-    titre: "Un carnet de suivi personnel",
-    texte:
-      "Pour noter vos rendez-vous, examens et symptômes, et l'exporter en PDF pour vos consultations.",
-    bandes: [8, 10, 4, 18, 6],
-    statut: "bientot",
-  },
+  // {
+  //   titre: "Un carnet de suivi personnel",
+  //   texte:
+  //     "Pour noter vos rendez-vous, examens et symptômes, et l'exporter en PDF pour vos consultations.",
+  //   bandes: [8, 10, 4, 18, 6],
+  //   statut: "bientot",
+  // },
 ] as const;
 
 const LIMITES = [
@@ -46,10 +46,10 @@ const LIMITES = [
     texte:
       "L'annuaire se limite à des faits : spécialité, lieu, prise en charge du syndrome de Cowden.",
   },
-  {
-    lead: "Pas d'hébergement de dossier médical.",
-    texte: "Votre carnet de suivi reste sur votre appareil. Rien n'est transmis à l'association.",
-  },
+  // {
+  //   lead: "Pas d'hébergement de dossier médical.",
+  //   texte: "Votre carnet de suivi reste sur votre appareil. Rien n'est transmis à l'association.",
+  // },
   {
     lead: "Pas de promesse de traitement",
     texte: "ni de recommandation de produit.",
@@ -73,8 +73,7 @@ export default function HomePage() {
           Une association de patientes, pour les personnes concernées par le gène PTEN
         </h1>
         <p className="max-w-[620px] text-xl text-[#2b2b28]">
-          Personne ne devrait traverser une maladie rare dans l&apos;isolement, ni passer des
-          années sans savoir qu&apos;elle porte un nom.
+          Trouver des réponses et éviter ainsi l&apos;errance médical.
         </p>
       </header>
 
@@ -84,8 +83,8 @@ export default function HomePage() {
           Qui sommes-nous ?
         </h2>
         <p className={P}>
-          PTEN Officiel France est une association loi 1901 créée en 2021 par Sophie Da Mota,
-          Delphine Chouhani, trois femmes concernées par le syndrome de Cowden.
+          PTEN Officiel France est une association loi 1901 créée en 2021 par Sophie Da Mota et
+          Delphine Chouhani, deux femmes concernées par le syndrome de Cowden.
           Nous sommes des patientes et des proches, pas des médecins.
         </p>
       </section>
@@ -161,7 +160,7 @@ export default function HomePage() {
         <p className={P}>
           L&apos;association repose sur des bénévoles. Le groupe Facebook est animé par des
           modératrices et administratrices qui ont plusieurs années de suivi et une bonne
-          connaissance des pathologies associées. Elles partagent leur expérience, avec une retenue
+          connaissance des pathologies associées. Elles partagent leurs expériences, avec une retenue
           médicale, et orientent vers les professionnels de santé quand c&apos;est nécessaire. Le
           site est alimenté par l&apos;équipe de l&apos;association.
         </p>
@@ -169,7 +168,7 @@ export default function HomePage() {
           Nous recherchons des bénévoles pour faire vivre ce travail : si vous souhaitez donner un
           peu de temps,{" "}
           <Link
-            href="/contact"
+            href="/pages/contactUs"
             className="border-b-2 border-[#e85d3d] font-semibold text-[#111111] no-underline hover:text-[#e85d3d]"
           >
             contactez-nous

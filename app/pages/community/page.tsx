@@ -23,18 +23,18 @@ export default function CommunityPage() {
 
       <CommunityMapLoader cities={cities} />
 
-      <ul className="mb-16 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3">
+      {/* <ul className="mb-16 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3">
         {cities.map((city) => (
           <li key={city.name} className="flex items-baseline gap-2">
             <span className="font-display text-2xl font-bold text-accent-text">{city.members}</span>
             <span className="text-sm text-ink/80">{city.name}</span>
           </li>
         ))}
-      </ul>
+      </ul> */}
 
       <p className="mb-0 text-center text-xl font-semibold">
         <ExternalLink
-          href="#TODO-lien-facebook"
+          href="https://www.facebook.com/groups/237414160467558"
           className="text-accent-text underline decoration-accent underline-offset-4"
         >
           Rejoins-Nous sur le groupe privé Facebook

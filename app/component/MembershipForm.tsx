@@ -57,7 +57,7 @@ export default function MembershipForm() {
 
   <div className="mb-15 mt-5 flex flex-col gap-4">
     <p>
-      Devenir simple adhérent pour faire vivre l'association ou contribuer à son évolution. La pathologie touche binen évidemment, le patient, mais aussi les proches autour de lui, c'est pour cela que les adhérents ne se limitent pas qu'au patient mais à tout leur entourage et personne désireuse d'aider à faire connaître ce syndrome encore trop eu connu.
+      Devenir simple adhérent pour faire vivre l'association ou contribuer à son évolution. La pathologie touche bien évidemment, le patient, mais aussi les proches autour de lui, c'est pour cela que les adhérents ne se limitent pas qu'au patient mais à tout leur entourage et personne désireuse d'aider à faire connaître ce syndrome encore trop eu connu.
     </p>
 
       <p className="stripe-band">
@@ -102,8 +102,8 @@ export default function MembershipForm() {
 
     <p>
       <li>
-        <span className="text-accent-text font-black textDecoration: underline">Cagnotte en ligne</span> type Kickstarter, GoFundMe, ou le même format avec des objectifs
-        clairs (à définir).
+        <span className="text-accent-text font-black textDecoration: underline">Cagnotte en ligne ponctuelle</span> type Kickstarter, GoFundMe, ou le même format avec des objectifs
+        clairs.
       </li>
     </p>
   </div>

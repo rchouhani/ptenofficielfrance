@@ -98,7 +98,7 @@ export default function ApprochesInternationalesFrancaisesPage() {
           </p>
           <p className="mb-4">
             Cette situation a fait l&apos;objet, en mai 2026, de deux questions écrites déposées à
-            l&apos;Assemblée nationale, interpellant le ministère de la Santé sur l&apos;errance diagnostique
+            l&apos;Assemblée Nationale, interpellant le ministère de la Santé sur l&apos;errance diagnostique
             fréquente, le manque de formation des professionnels de santé sur cette pathologie, et la
             difficulté d&apos;accéder à un suivi coordonné sur l&apos;ensemble du territoire. Ces questions
             illustrent un constat que beaucoup de familles concernées partagent : le syndrome de Cowden ne
@@ -134,8 +134,8 @@ export default function ApprochesInternationalesFrancaisesPage() {
         <Sources
           id="sources"
           sources={[
-            { note: "Assemblée nationale", label: "Question écrite n° 15069", href: "https://questions.assemblee-nationale.fr/q17/17-15069QE.htm" },
-            { note: "Assemblée nationale", label: "Question écrite n° 15427", href: "https://questions.assemblee-nationale.fr/q17/17-15427QE.htm" },
+            { note: "Assemblée Nationale", label: "Question écrite n° 15069", href: "https://questions.assemblee-nationale.fr/q17/17-15069QE.htm" },
+            { note: "Assemblée Nationale", label: "Question écrite n° 15427", href: "https://questions.assemblee-nationale.fr/q17/17-15427QE.htm" },
             { note: "MedlinePlus Genetics", label: "PTEN gene (référence à l'étude du French Cowden Disease Network, 2013)", href: "https://medlineplus.gov/genetics/gene/pten/" },
           ]}
         />

@@ -42,7 +42,7 @@ export default function DemarchesAdministrativesPage() {
         </Callout>
 
         <p className="mb-6 leading-relaxed">
-          Le syndrome de Cowden et les autres formes de PHTS nécessitent un suivi médical à vie, sur
+          Le syndrome de Cowden et les autres formes de PHTS (PTEN Hamartoma Tumour Syndrome) nécessitent un suivi médical à vie, sur
           plusieurs spécialités. Certaines démarches permettent d&apos;alléger le coût et la logistique de ce
           suivi.
         </p>
